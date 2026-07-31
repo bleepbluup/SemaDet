@@ -1,0 +1,46 @@
+[
+  {
+    "method": "YARA Rules",
+    "DR": 47.69230769230769,
+    "FPR": 0.0,
+    "F1": 0.6458333333333334,
+    "per_family_dr": {
+      "W32_Simile": 20.689655172413794,
+      "Win32_MetaPHOR": 100.0,
+      "Win32_Evol": 50.0
+    }
+  },
+  {
+    "method": "Opcode Freq. + SVM",
+    "DR": 67.6923076923077,
+    "FPR": 0.0,
+    "F1": 0.8073394495412844,
+    "per_family_dr": {
+      "W32_Simile": 100.0,
+      "Win32_MetaPHOR": 100.0,
+      "Win32_Evol": 4.545454545454546
+    }
+  },
+  {
+    "method": "API Seq. + LSTM",
+    "DR": 100.0,
+    "FPR": 12.5,
+    "F1": 0.896551724137931,
+    "per_family_dr": {
+      "W32_Simile": 100.0,
+      "Win32_MetaPHOR": 100.0,
+      "Win32_Evol": 100.0
+    }
+  },
+  {
+    "method": "Raw CFG + GCN",
+    "DR": 100.0,
+    "FPR": 27.500000000000004,
+    "F1": 0.7975460122699386,
+    "per_family_dr": {
+      "W32_Simile": 100.0,
+      "Win32_MetaPHOR": 100.0,
+      "Win32_Evol": 100.0
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "table_I_row": {
+    "method": "SemaDet (Ours)",
+    "DR": 100.0,
+    "FPR": 0.0,
+    "F1": 1.0
+  },
+  "table_II_per_family_binary_dr": {
+    "W32_Simile": 100.0,
+    "Win32_MetaPHOR": 100.0,
+    "Win32_Evol": 100.0
+  },
+  "table_II_per_family_exact_accuracy": {
+    "W32_Simile": 100.0,
+    "Win32_MetaPHOR": 100.0,
+    "Win32_Evol": 100.0
+  },
+  "variant_attribution_accuracy": 100.0
+}

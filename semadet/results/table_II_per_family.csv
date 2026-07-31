@@ -1,0 +1,4 @@
+Family,Variants (paper),SemaDet DR (%) [ours],SemaDet DR (%) [paper],API+LSTM DR (%) [ours],API+LSTM DR (%) [paper]
+W32_Simile,149,100.0,96.8,100.0,83.2
+Win32_MetaPHOR,87,100.0,91.1,100.0,74.8
+Win32_Evol,112,100.0,94.9,100.0,80.1

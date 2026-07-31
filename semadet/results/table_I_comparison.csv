@@ -1,0 +1,6 @@
+Method,DR (%),FPR (%),F1,Paper DR (%),Paper FPR (%),Paper F1
+YARA Rules,47.7,0.0,0.646,51.2,0.4,0.671
+Opcode Freq. + SVM,67.7,0.0,0.807,63.7,3.1,0.748
+API Seq. + LSTM,100.0,12.5,0.897,79.4,2.8,0.861
+Raw CFG + GCN,100.0,27.5,0.798,81.9,3.4,0.878
+SemaDet (Ours),100.0,0.0,1.0,94.3,2.1,0.96
